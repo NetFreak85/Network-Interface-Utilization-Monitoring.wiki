@@ -54,12 +54,6 @@ To run the tool and generate traffic reports:
    - CLI Output: if the boolean var `PrintCLI` is enable in the `network_config.yaml` yaml file, the collected data will be show in the terminal.
    - Text File Output: All the data collected will be save into a .txt file based on the `hostname`of the network device. 
 
-3. **Example**:
-   ```bash
-   python monitor.py --config config.yaml --output reports/traffic_report.txt
-   ```
-   This generates a report file named `traffic_report.txt` in the `reports/` directory.
-
 ## Contributing
 Contributions are welcome! To contribute to the project:
 1. Fork the repository.
