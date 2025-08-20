@@ -37,7 +37,7 @@ To set up the Network Interface Utilization Monitoring tool, follow these steps:
    ```
 
 3. **Configure Device Access**:
-   Update the configuration file (e.g., `config.yaml` or equivalent) with the IP addresses, usernames, and passwords for your Cisco NX-OS devices. Ensure SSH access is enabled on the target devices.
+   Update the configuration file (e.g., `network_config.yaml`) with the IP addresses, usernames, and passwords for your Cisco NX-OS devices. Ensure SSH access is enabled on the target devices.
 
 ## Usage
 To run the tool and generate traffic reports:
@@ -51,8 +51,8 @@ To run the tool and generate traffic reports:
    This command reads the device configuration from `config.yaml` and starts monitoring interface traffic.
 
 2. **Output Options**:
-   - CLI Output: View real-time traffic rankings directly in the terminal.
-   - Text File Output: Reports are saved to a specified directory (e.g., `reports/`) as text files for later review.
+   - CLI Output: if the boolean var `PrintCLI` is enable in the `network_config.yaml` yaml file, the collected data will be show in the terminal.
+   - Text File Output: All the data collected will be save into a .txt file based on the `hostname`of the network device. 
 
 3. **Example**:
    ```bash
