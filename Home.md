@@ -24,15 +24,16 @@ This tool is built for network engineers who need to monitor and analyze interfa
 To set up the Network Interface Utilization Monitoring tool, follow these steps:
 
 1. **Clone the Repository**:
+
    ```bash
-   git clone https://github.com/NetFreak85/Network-Interface-Utilization-Monitoring.git
-   cd Network-Interface-Utilization-Monitoring
+      git clone https://github.com/NetFreak85/Network-Interface-Utilization-Monitoring.git
+      cd Network-Interface-Utilization-Monitoring
    ```
 
-2. **Install Dependencies**:
-   Ensure you have Python 3.6 or higher installed. Install the required Python packages using pip:
+2. **Install the required Python libraries:**:
+   
    ```bash
-   pip install -r requirements.txt
+      pip install PyYAML requests 
    ```
    Note: The `requirements.txt` file should include libraries such as `paramiko` for SSH connections to Cisco devices, `heapq` for priority queue operations, and any other dependencies your tool uses. If not provided, users should check the source code for required libraries.
 
@@ -44,7 +45,9 @@ To run the tool and generate traffic reports:
 
 1. **Basic Command**:
    ```bash
-   python monitor.py --config config.yaml
+      python network_interface_traffic_analyzer.py
+      or
+      ./network_interface_traffic_analyzer.py
    ```
    This command reads the device configuration from `config.yaml` and starts monitoring interface traffic.
 
@@ -57,9 +60,6 @@ To run the tool and generate traffic reports:
    python monitor.py --config config.yaml --output reports/traffic_report.txt
    ```
    This generates a report file named `traffic_report.txt` in the `reports/` directory.
-
-4. **Additional Options**:
-   Run `python monitor.py --help` for a full list of command-line arguments, such as filtering specific interfaces or setting polling intervals.
 
 ## Contributing
 Contributions are welcome! To contribute to the project:
