@@ -35,7 +35,6 @@ To set up the Network Interface Utilization Monitoring tool, follow these steps:
    ```bash
       pip install PyYAML requests 
    ```
-   Note: The `requirements.txt` file should include libraries such as `paramiko` for SSH connections to Cisco devices, `heapq` for priority queue operations, and any other dependencies your tool uses. If not provided, users should check the source code for required libraries.
 
 3. **Configure Device Access**:
    Update the configuration file (e.g., `config.yaml` or equivalent) with the IP addresses, usernames, and passwords for your Cisco NX-OS devices. Ensure SSH access is enabled on the target devices.
